@@ -7,6 +7,8 @@ This project focuses on analysing a banking database using Oracle SQL to identif
 - Customers: 6 records
 - Branches: 3 records
 - Accounts: 7 records
+- ### ER Diagram
+-![NovaBank Schema Diagram](01_schema_diagram.png)
 
 ## SQL Concepts Applied
 - DDL and DML
@@ -32,7 +34,9 @@ This project focuses on analysing a banking database using Oracle SQL to identif
 - Database schema diagram
 - Table creation and data insertion queries
 - 20 SQL analysis questions with queries and outputs
-
+- [Database Schema Diagram](01_schema_diagram.png)
+- [Table Creation and Insert Queries](02_table_creation_and_insert_queries.txt)
+- [SQL Analysis Queries and Outputs](03_analysis_queries_and_outputs.txt)
 ## Tools Used
 Oracle SQL, SQL*Plus and GitHub.
 
